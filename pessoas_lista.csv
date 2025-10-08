@@ -1,0 +1,6 @@
+id,nome,idade,gostos
+1,André,30,"['Moda', 'Ciência']"
+2,Carlos,25,"['História', 'Games', 'Viagem']"
+3,Felipe,20,"['Cinema', 'Natureza']"
+4,Lucas,28,"['Natureza', 'Futebol']"
+5,Marcos,22,"['Política', 'Dança', 'Viagem', 'Natureza']"
